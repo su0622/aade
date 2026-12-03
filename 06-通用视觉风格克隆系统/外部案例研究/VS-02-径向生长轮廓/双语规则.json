@@ -1,0 +1,83 @@
+{
+  "system_version": "2.0.0",
+  "style": {
+    "id": "VS-02",
+    "version": "1.0.0",
+    "status": "research_candidate_with_controlled_demo",
+    "name": {
+      "zh": "径向生长轮廓",
+      "en": "Radial growth contours"
+    },
+    "rules": [
+      {
+        "id": "R04-01",
+        "module": "04",
+        "binding": "core",
+        "priority": "must",
+        "evidence": {
+          "kind": "research_adaptation",
+          "source": "https://www.visualcinnamon.com/art/epfl-growing-cities/",
+          "location": "作者项目页的杭州局部"
+        },
+        "instruction": {
+          "zh": "每个对象用一个独立的径向簇，阶段从共同中心向外展开。",
+          "en": "Use a separate radial cluster per entity, with stages extending from the same center."
+        }
+      },
+      {
+        "id": "R06-01",
+        "module": "06",
+        "binding": "core",
+        "priority": "must",
+        "evidence": {
+          "kind": "research_adaptation",
+          "source": "https://www.visualcinnamon.com/art/epfl-growing-cities/",
+          "location": "作者项目页的杭州局部"
+        },
+        "instruction": {
+          "zh": "保持坐标和四期配色，细线承担时间层轮廓，少量短尖峰强化局部节奏。",
+          "en": "Keep coordinates and stage colors fixed. Use fine outlines for the time layers and sparse short accents for local rhythm."
+        }
+      }
+    ]
+  },
+  "task": {
+    "id": "VS-02-TPL",
+    "mode": "extract",
+    "preset": "transfer",
+    "active_rule_ids": [
+      "R04-01",
+      "R06-01"
+    ],
+    "slots": {
+      "SUBJECT": {
+        "zh": "{{SUBJECT}}",
+        "en": "{{SUBJECT}}"
+      },
+      "FORMAT": {
+        "zh": "{{FORMAT}}",
+        "en": "{{FORMAT}}"
+      },
+      "DATA": {
+        "zh": "{{DATA}}",
+        "en": "{{DATA}}"
+      }
+    },
+    "adaptations": {},
+    "limits": [
+      {
+        "zh": "使用 DATA 槽位指定的数据，保持数据对象与通道的对应关系，数值和量纲可从标签回读。",
+        "en": "Use the data supplied in DATA. Preserve the mapping from data objects to channels and make values and units readable from exact labels."
+      },
+      {
+        "zh": "参考观察只用于确定视觉规则。使用本次主题自己的数据、图形和构图。",
+        "en": "Use reference observations to set visual rules. Use the new subject's own data, shapes and composition."
+      }
+    ]
+  },
+  "review": {
+    "image_state": "controlled_simulation_not_model_validated",
+    "rendered_demo": "原创对照练习.jpg",
+    "data": "模拟数据.csv"
+  }
+}

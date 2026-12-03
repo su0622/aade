@@ -1,0 +1,83 @@
+{
+  "system_version": "2.0.0",
+  "style": {
+    "id": "VS-01",
+    "version": "1.0.0",
+    "status": "research_candidate_with_controlled_demo",
+    "name": {
+      "zh": "水彩底图",
+      "en": "Watercolor terrain layers"
+    },
+    "rules": [
+      {
+        "id": "R07-01",
+        "module": "07",
+        "binding": "core",
+        "priority": "must",
+        "evidence": {
+          "kind": "research_adaptation",
+          "source": "https://stamen.com/work/maps-stamen-com/",
+          "location": "项目页中名为 watercolor 的地图图版"
+        },
+        "instruction": {
+          "zh": "位置与轮廓冻结，底图边缘可柔化，步道轮廓和文字保持清晰。",
+          "en": "Freeze geometry. Soften only background pigment edges and keep routes and labels sharp."
+        }
+      },
+      {
+        "id": "R09-01",
+        "module": "09",
+        "binding": "core",
+        "priority": "must",
+        "evidence": {
+          "kind": "research_adaptation",
+          "source": "https://stamen.com/work/maps-stamen-com/",
+          "location": "项目页中名为 watercolor 的地图图版"
+        },
+        "instruction": {
+          "zh": "暖纸上用半透明蓝绿土色层叠，并让低对比颗粒留在底图。",
+          "en": "Layer translucent blue, green and earth pigments over warm paper. Keep low-contrast grain in the background layer."
+        }
+      }
+    ]
+  },
+  "task": {
+    "id": "VS-01-TPL",
+    "mode": "extract",
+    "preset": "transfer",
+    "active_rule_ids": [
+      "R07-01",
+      "R09-01"
+    ],
+    "slots": {
+      "SUBJECT": {
+        "zh": "{{SUBJECT}}",
+        "en": "{{SUBJECT}}"
+      },
+      "FORMAT": {
+        "zh": "{{FORMAT}}",
+        "en": "{{FORMAT}}"
+      },
+      "DATA": {
+        "zh": "{{DATA}}",
+        "en": "{{DATA}}"
+      }
+    },
+    "adaptations": {},
+    "limits": [
+      {
+        "zh": "使用 DATA 槽位指定的数据，保持数据对象与通道的对应关系，数值和量纲可从标签回读。",
+        "en": "Use the data supplied in DATA. Preserve the mapping from data objects to channels and make values and units readable from exact labels."
+      },
+      {
+        "zh": "参考观察只用于确定视觉规则。使用本次主题自己的数据、图形和构图。",
+        "en": "Use reference observations to set visual rules. Use the new subject's own data, shapes and composition."
+      }
+    ]
+  },
+  "review": {
+    "image_state": "controlled_simulation_not_model_validated",
+    "rendered_demo": "原创对照练习.jpg",
+    "data": "模拟数据.csv"
+  }
+}

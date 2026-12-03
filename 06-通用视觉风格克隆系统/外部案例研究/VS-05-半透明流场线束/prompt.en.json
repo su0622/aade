@@ -1,0 +1,36 @@
+{
+  "system_version": "2.0.0",
+  "style_id": "VS-05",
+  "style_version": "1.0.0",
+  "style_name": "Translucent flow bundles",
+  "task_id": "VS-05-TPL",
+  "mode": "extract",
+  "preset": "transfer",
+  "rules": [
+    {
+      "id": "R06-01",
+      "module": "06",
+      "binding": "core",
+      "priority": "must",
+      "instruction": "Freeze all paths and the obstacle. Organize two branches as smooth bundles and adjust only stroke weight and opacity consistently.",
+      "adaptation": null
+    },
+    {
+      "id": "R02-01",
+      "module": "02",
+      "binding": "core",
+      "priority": "must",
+      "instruction": "Set deep teal-blue streams against a pale cool ground. Keep the obstacle and arrows legible.",
+      "adaptation": null
+    }
+  ],
+  "slots": {
+    "SUBJECT": "{{SUBJECT}}",
+    "FORMAT": "{{FORMAT}}",
+    "DATA": "{{DATA}}"
+  },
+  "limits": [
+    "Use the data supplied in DATA. Preserve the mapping from data objects to channels and make values and units readable from exact labels.",
+    "Use reference observations to set visual rules. Use the new subject's own data, shapes and composition."
+  ]
+}

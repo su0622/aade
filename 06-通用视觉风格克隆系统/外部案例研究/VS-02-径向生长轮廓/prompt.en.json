@@ -1,0 +1,36 @@
+{
+  "system_version": "2.0.0",
+  "style_id": "VS-02",
+  "style_version": "1.0.0",
+  "style_name": "Radial growth contours",
+  "task_id": "VS-02-TPL",
+  "mode": "extract",
+  "preset": "transfer",
+  "rules": [
+    {
+      "id": "R04-01",
+      "module": "04",
+      "binding": "core",
+      "priority": "must",
+      "instruction": "Use a separate radial cluster per entity, with stages extending from the same center.",
+      "adaptation": null
+    },
+    {
+      "id": "R06-01",
+      "module": "06",
+      "binding": "core",
+      "priority": "must",
+      "instruction": "Keep coordinates and stage colors fixed. Use fine outlines for the time layers and sparse short accents for local rhythm.",
+      "adaptation": null
+    }
+  ],
+  "slots": {
+    "SUBJECT": "{{SUBJECT}}",
+    "FORMAT": "{{FORMAT}}",
+    "DATA": "{{DATA}}"
+  },
+  "limits": [
+    "Use the data supplied in DATA. Preserve the mapping from data objects to channels and make values and units readable from exact labels.",
+    "Use reference observations to set visual rules. Use the new subject's own data, shapes and composition."
+  ]
+}

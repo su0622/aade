@@ -1,0 +1,83 @@
+{
+  "system_version": "2.0.0",
+  "style": {
+    "id": "VS-03",
+    "version": "1.0.0",
+    "status": "research_candidate_with_controlled_demo",
+    "name": {
+      "zh": "模组拼布网格",
+      "en": "Modular patchwork grid"
+    },
+    "rules": [
+      {
+        "id": "R15-01",
+        "module": "15",
+        "binding": "core",
+        "priority": "must",
+        "evidence": {
+          "kind": "research_adaptation",
+          "source": "https://www.visualcinnamon.com/collection/patchwork-kingdoms/",
+          "location": "收藏系列中的第 882 件 Hepqasar"
+        },
+        "instruction": {
+          "zh": "规则网格一格一条记录，用统一尺寸和固定填色传达状态。",
+          "en": "Use one record per equal-sized grid cell. Encode status with a stable fill color."
+        }
+      },
+      {
+        "id": "R09-01",
+        "module": "09",
+        "binding": "core",
+        "priority": "must",
+        "evidence": {
+          "kind": "research_adaptation",
+          "source": "https://www.visualcinnamon.com/collection/patchwork-kingdoms/",
+          "location": "收藏系列中的第 882 件 Hepqasar"
+        },
+        "instruction": {
+          "zh": "在单元内限量添加简明几何纹样，保留色块的主要辨识面积。",
+          "en": "Constrain simple geometric decoration to the cell interior and leave enough status color exposed."
+        }
+      }
+    ]
+  },
+  "task": {
+    "id": "VS-03-TPL",
+    "mode": "extract",
+    "preset": "transfer",
+    "active_rule_ids": [
+      "R15-01",
+      "R09-01"
+    ],
+    "slots": {
+      "SUBJECT": {
+        "zh": "{{SUBJECT}}",
+        "en": "{{SUBJECT}}"
+      },
+      "FORMAT": {
+        "zh": "{{FORMAT}}",
+        "en": "{{FORMAT}}"
+      },
+      "DATA": {
+        "zh": "{{DATA}}",
+        "en": "{{DATA}}"
+      }
+    },
+    "adaptations": {},
+    "limits": [
+      {
+        "zh": "使用 DATA 槽位指定的数据，保持数据对象与通道的对应关系，数值和量纲可从标签回读。",
+        "en": "Use the data supplied in DATA. Preserve the mapping from data objects to channels and make values and units readable from exact labels."
+      },
+      {
+        "zh": "参考观察只用于确定视觉规则。使用本次主题自己的数据、图形和构图。",
+        "en": "Use reference observations to set visual rules. Use the new subject's own data, shapes and composition."
+      }
+    ]
+  },
+  "review": {
+    "image_state": "controlled_simulation_not_model_validated",
+    "rendered_demo": "原创对照练习.jpg",
+    "data": "模拟数据.csv"
+  }
+}

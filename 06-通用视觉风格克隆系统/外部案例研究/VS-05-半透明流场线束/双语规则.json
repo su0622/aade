@@ -1,0 +1,83 @@
+{
+  "system_version": "2.0.0",
+  "style": {
+    "id": "VS-05",
+    "version": "1.0.0",
+    "status": "research_candidate_with_controlled_demo",
+    "name": {
+      "zh": "半透明流场线束",
+      "en": "Translucent flow bundles"
+    },
+    "rules": [
+      {
+        "id": "R06-01",
+        "module": "06",
+        "binding": "core",
+        "priority": "must",
+        "evidence": {
+          "kind": "research_adaptation",
+          "source": "https://www.visualcinnamon.com/art/elemental-flows/",
+          "location": "Elemental Flows 系列中的 Water 整幅图"
+        },
+        "instruction": {
+          "zh": "固定所有路径和岛体位置，用平滑线束组织两支，按统一规则调整线宽与不透明度。",
+          "en": "Freeze all paths and the obstacle. Organize two branches as smooth bundles and adjust only stroke weight and opacity consistently."
+        }
+      },
+      {
+        "id": "R02-01",
+        "module": "02",
+        "binding": "core",
+        "priority": "must",
+        "evidence": {
+          "kind": "research_adaptation",
+          "source": "https://www.visualcinnamon.com/art/elemental-flows/",
+          "location": "Elemental Flows 系列中的 Water 整幅图"
+        },
+        "instruction": {
+          "zh": "浅冷底衬深青蓝线束，保留岛体和方向箭头的清晰轮廓。",
+          "en": "Set deep teal-blue streams against a pale cool ground. Keep the obstacle and arrows legible."
+        }
+      }
+    ]
+  },
+  "task": {
+    "id": "VS-05-TPL",
+    "mode": "extract",
+    "preset": "transfer",
+    "active_rule_ids": [
+      "R06-01",
+      "R02-01"
+    ],
+    "slots": {
+      "SUBJECT": {
+        "zh": "{{SUBJECT}}",
+        "en": "{{SUBJECT}}"
+      },
+      "FORMAT": {
+        "zh": "{{FORMAT}}",
+        "en": "{{FORMAT}}"
+      },
+      "DATA": {
+        "zh": "{{DATA}}",
+        "en": "{{DATA}}"
+      }
+    },
+    "adaptations": {},
+    "limits": [
+      {
+        "zh": "使用 DATA 槽位指定的数据，保持数据对象与通道的对应关系，数值和量纲可从标签回读。",
+        "en": "Use the data supplied in DATA. Preserve the mapping from data objects to channels and make values and units readable from exact labels."
+      },
+      {
+        "zh": "参考观察只用于确定视觉规则。使用本次主题自己的数据、图形和构图。",
+        "en": "Use reference observations to set visual rules. Use the new subject's own data, shapes and composition."
+      }
+    ]
+  },
+  "review": {
+    "image_state": "controlled_simulation_not_model_validated",
+    "rendered_demo": "原创对照练习.jpg",
+    "data": "模拟数据.csv"
+  }
+}
