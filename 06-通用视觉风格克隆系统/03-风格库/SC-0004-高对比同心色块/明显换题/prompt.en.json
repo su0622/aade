@@ -1,0 +1,45 @@
+{
+  "system_version": "2.0.0",
+  "style_id": "SC-0004",
+  "style_version": "1.0.0",
+  "style_name": "High-contrast concentric data disks",
+  "task_id": "SC-0004-B",
+  "mode": "apply",
+  "preset": "transfer",
+  "rules": [
+    {
+      "id": "R04-01",
+      "module": "04",
+      "binding": "core",
+      "priority": "must",
+      "instruction": "Use one large set of concentric color fields as the focal point and leave broad paper margins. Put the title above and tie each label to a specific stage disk.",
+      "adaptation": null
+    },
+    {
+      "id": "R02-01",
+      "module": "02",
+      "binding": "core",
+      "priority": "must",
+      "instruction": "From center outward use charcoal, cobalt, yellow gold and deep red. Use warm gray paper and dark ink for values.",
+      "adaptation": null
+    },
+    {
+      "id": "R15-01",
+      "module": "15",
+      "binding": "core",
+      "priority": "must",
+      "instruction": "For increasing cumulative values use whole disk area from a common center with radius proportional to the square root of the value. Supply exact labels and define area in the caption.",
+      "adaptation": null
+    }
+  ],
+  "slots": {
+    "SUBJECT": "Cumulative restored area of a reserve",
+    "FOCUS": "Cumulative restored area of a reserve quantitative comparison",
+    "FORMAT": "1080 × 720 px landscape infographic with Chinese labels, PNG"
+  },
+  "limits": [
+    "Cumulative values, unit 公顷. 阶段一 26，阶段二 46，阶段三 78，阶段四 100",
+    "Use the supplied data. Verify units, labels, counts and scales. Supply a title and legend for the current subject.",
+    "Use the required Chinese copy and retain only the labels needed to read the chart."
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "system_version": "2.0.0",
+  "style_id": "SC-0001",
+  "style_version": "1.0.0",
+  "style_name": "Bilateral unit pictograms",
+  "task_id": "SC-0001-B",
+  "mode": "apply",
+  "preset": "transfer",
+  "rules": [
+    {
+      "id": "R04-01",
+      "module": "04",
+      "binding": "core",
+      "priority": "must",
+      "instruction": "Use one fixed vertical divider. Build left and right groups from the divider outward. Give each period one row and align its label in a single column.",
+      "adaptation": null
+    },
+    {
+      "id": "R15-01",
+      "module": "15",
+      "binding": "core",
+      "priority": "must",
+      "instruction": "Keep symbol size and spacing constant for a measure. Encode amount by count. Substitute the silhouette for a new subject and state a fixed amount per symbol.",
+      "adaptation": null
+    },
+    {
+      "id": "R02-01",
+      "module": "02",
+      "binding": "core",
+      "priority": "must",
+      "instruction": "Use warm off-white paper, dark charcoal for the data and light brown-gray for the divider and row guides.",
+      "adaptation": null
+    }
+  ],
+  "slots": {
+    "SUBJECT": "Public library reading seats",
+    "FOCUS": "Public library reading seats quantitative comparison",
+    "FORMAT": "1080 × 720 px landscape infographic with Chinese labels, PNG"
+  },
+  "limits": [
+    "Series order ['中心馆', '社区馆'], unit 席. 2020 [40, 30]，2022 [50, 60]，2024 [60, 90]. Each pictogram represents 10 席.",
+    "Use the supplied data. Verify units, labels, counts and scales. Supply a title and legend for the current subject.",
+    "Use the required Chinese copy and retain only the labels needed to read the chart."
+  ]
+}

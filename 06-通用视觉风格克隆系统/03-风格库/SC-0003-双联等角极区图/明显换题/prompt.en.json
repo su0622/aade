@@ -1,0 +1,45 @@
+{
+  "system_version": "2.0.0",
+  "style_id": "SC-0003",
+  "style_version": "1.0.0",
+  "style_name": "Paired equal-angle polar-area chart",
+  "task_id": "SC-0003-B",
+  "mode": "apply",
+  "preset": "transfer",
+  "rules": [
+    {
+      "id": "R04-01",
+      "module": "04",
+      "binding": "core",
+      "priority": "must",
+      "instruction": "Place two periods side by side as polar panels. Start at the top, run clockwise through twelve months and share a scale.",
+      "adaptation": null
+    },
+    {
+      "id": "R15-01",
+      "module": "15",
+      "binding": "core",
+      "priority": "must",
+      "instruction": "Use equal-angle monthly wedges. Encode each category with independent area from the same center, setting radius proportional to the square root of the value. Draw larger wedges first within a month.",
+      "adaptation": null
+    },
+    {
+      "id": "R02-01",
+      "module": "02",
+      "binding": "core",
+      "priority": "must",
+      "instruction": "Use muted teal, soft pink and coal gray for three categories. Use pale paper-colored borders to separate wedges and supply a fresh title and legend.",
+      "adaptation": null
+    }
+  ],
+  "slots": {
+    "SUBJECT": "Public garden water use by month",
+    "FOCUS": "Public garden water use by month quantitative comparison",
+    "FORMAT": "1080 × 720 px landscape infographic with Chinese labels, PNG"
+  },
+  "limits": [
+    "Chronological January to December arrays. Values within each month follow ['灌溉', '喷泉', '清洗'], unit 立方米. 第一年 [[19,11,5],[20,9,5],[28,12,6],[43,17,6],[64,21,8],[77,25,9],[87,30,12],[90,31,10],[70,26,8],[52,19,8],[32,14,6],[21,11,5]]，第二年 [[18,10,5],[21,9,6],[26,12,6],[37,16,7],[50,20,9],[63,22,9],[69,26,11],[74,27,11],[54,24,8],[43,17,7],[30,12,6],[20,10,6]]",
+    "Use the supplied data. Verify units, labels, counts and scales. Supply a title and legend for the current subject.",
+    "Use the required Chinese copy and retain only the labels needed to read the chart."
+  ]
+}

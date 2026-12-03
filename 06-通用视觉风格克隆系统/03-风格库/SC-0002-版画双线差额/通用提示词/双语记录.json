@@ -1,0 +1,124 @@
+{
+  "system_version": "2.0.0",
+  "style": {
+    "id": "SC-0002",
+    "version": "1.0.0",
+    "status": "candidate_programmatic_examples",
+    "name": {
+      "zh": "版画双线差额",
+      "en": "Engraved two-series balance chart"
+    },
+    "reference": {
+      "relative_path": "../参考图.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:1786_Playfair_-_12_Exports_and_imports_to_and_from_Denmark_%26_Norway_from_1700_to_1780.jpg",
+      "publication_year": 1786,
+      "credit": "Wikimedia Commons 标为公有领域"
+    },
+    "rules": [
+      {
+        "id": "R04-01",
+        "module": "04",
+        "binding": "core",
+        "priority": "must",
+        "evidence": {
+          "kind": "visible_observation",
+          "source": "../参考图.jpg",
+          "location": "深色外框、内部格线、底部年份和右侧刻度",
+          "note": "由单件馆藏参考图提取，已在本档案两种主题图中应用。"
+        },
+        "instruction": {
+          "zh": "绘制矩形框和细网格，沿下边排列等距时间，右边标注数值尺度。两条线共用坐标轴。",
+          "en": "Draw a rectangular frame and a fine grid. Place evenly spaced times below and value ticks to the right. Use the same axes for both lines."
+        },
+        "check": {
+          "zh": "检查两条线是否共用单位、刻度和基线。",
+          "en": "Verify that both lines share the unit, ticks and baseline."
+        }
+      },
+      {
+        "id": "R06-01",
+        "module": "06",
+        "binding": "core",
+        "priority": "must",
+        "evidence": {
+          "kind": "visible_observation",
+          "source": "../参考图.jpg",
+          "location": "交叉的两根线与间隙色带",
+          "note": "由单件馆藏参考图提取，已在本档案两种主题图中应用。"
+        },
+        "instruction": {
+          "zh": "以两根连续折线描出序列，只在两线之间按谁更大分别填色，色带边界在真实交点切换。",
+          "en": "Draw two continuous polylines. Fill only the space between them, choosing the tint by the larger series and switching it at the actual crossover."
+        },
+        "check": {
+          "zh": "核对每个交点和色带切换位置。",
+          "en": "Check each intersection and its tint transition."
+        }
+      },
+      {
+        "id": "R02-01",
+        "module": "02",
+        "binding": "core",
+        "priority": "must",
+        "evidence": {
+          "kind": "visible_observation",
+          "source": "../参考图.jpg",
+          "location": "红线、赭金线和两种浅填色",
+          "note": "由单件馆藏参考图提取，已在本档案两种主题图中应用。"
+        },
+        "instruction": {
+          "zh": "使用砖红和暗赭区分两条线，差额区域用淡粉或浅麦色，暖白留给图面底色。",
+          "en": "Use brick red and dark ochre for the two lines, pale rose or light wheat for the gaps and warm off-white for the page."
+        },
+        "check": {
+          "zh": "浅色覆盖后仍能辨认两线及格线。",
+          "en": "Both lines and the grid remain legible beneath the light tints."
+        }
+      }
+    ]
+  },
+  "task": {
+    "id": "SC-0002-TPL",
+    "mode": "extract",
+    "preset": "transfer",
+    "active_rule_ids": [
+      "R04-01",
+      "R06-01",
+      "R02-01"
+    ],
+    "slots": {
+      "SUBJECT": {
+        "zh": "{{SUBJECT}}",
+        "en": "{{SUBJECT}}"
+      },
+      "FOCUS": {
+        "zh": "{{FOCUS}}",
+        "en": "{{FOCUS}}"
+      },
+      "FORMAT": {
+        "zh": "{{FORMAT}}",
+        "en": "{{FORMAT}}"
+      },
+      "DATA": {
+        "zh": "{{DATA}}",
+        "en": "{{DATA}}"
+      }
+    },
+    "adaptations": {},
+    "limits": [
+      {
+        "zh": "使用给定数据，逐项核对单位、数据标签、数量和比例。使用当前主题的标题和图例。",
+        "en": "Use the supplied data. Verify units, labels, counts and scales. Supply a title and legend for the current subject."
+      },
+      {
+        "zh": "包含中文必要文字，图面只保留阅读需要的标签。",
+        "en": "Use the required Chinese copy and retain only the labels needed to read the chart."
+      }
+    ]
+  },
+  "review": {
+    "image_state": "not_generated",
+    "engine": null,
+    "external_model": null
+  }
+}

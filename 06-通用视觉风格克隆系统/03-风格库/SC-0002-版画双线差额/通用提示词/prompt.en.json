@@ -1,0 +1,45 @@
+{
+  "system_version": "2.0.0",
+  "style_id": "SC-0002",
+  "style_version": "1.0.0",
+  "style_name": "Engraved two-series balance chart",
+  "task_id": "SC-0002-TPL",
+  "mode": "extract",
+  "preset": "transfer",
+  "rules": [
+    {
+      "id": "R04-01",
+      "module": "04",
+      "binding": "core",
+      "priority": "must",
+      "instruction": "Draw a rectangular frame and a fine grid. Place evenly spaced times below and value ticks to the right. Use the same axes for both lines.",
+      "adaptation": null
+    },
+    {
+      "id": "R06-01",
+      "module": "06",
+      "binding": "core",
+      "priority": "must",
+      "instruction": "Draw two continuous polylines. Fill only the space between them, choosing the tint by the larger series and switching it at the actual crossover.",
+      "adaptation": null
+    },
+    {
+      "id": "R02-01",
+      "module": "02",
+      "binding": "core",
+      "priority": "must",
+      "instruction": "Use brick red and dark ochre for the two lines, pale rose or light wheat for the gaps and warm off-white for the page.",
+      "adaptation": null
+    }
+  ],
+  "slots": {
+    "SUBJECT": "{{SUBJECT}}",
+    "FOCUS": "{{FOCUS}}",
+    "FORMAT": "{{FORMAT}}",
+    "DATA": "{{DATA}}"
+  },
+  "limits": [
+    "Use the supplied data. Verify units, labels, counts and scales. Supply a title and legend for the current subject.",
+    "Use the required Chinese copy and retain only the labels needed to read the chart."
+  ]
+}

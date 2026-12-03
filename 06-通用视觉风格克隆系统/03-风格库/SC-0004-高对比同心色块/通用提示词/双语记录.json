@@ -1,0 +1,124 @@
+{
+  "system_version": "2.0.0",
+  "style": {
+    "id": "SC-0004",
+    "version": "1.0.0",
+    "status": "candidate_programmatic_examples",
+    "name": {
+      "zh": "高对比同心色块",
+      "en": "High-contrast concentric data disks"
+    },
+    "reference": {
+      "relative_path": "../参考图.jpg",
+      "source_url": "https://www.loc.gov/item/2013650442/",
+      "publication_year": 1900,
+      "credit": "美国国会图书馆 Prints & Photographs Division，LC-DIG-ppmsca-33884"
+    },
+    "rules": [
+      {
+        "id": "R04-01",
+        "module": "04",
+        "binding": "core",
+        "priority": "must",
+        "evidence": {
+          "kind": "visible_observation",
+          "source": "../参考图.jpg",
+          "location": "大标题、主图中心与周围留白",
+          "note": "由单件馆藏参考图提取，已在本档案两种主题图中应用。"
+        },
+        "instruction": {
+          "zh": "用一组大尺度同心色块作画面锚点，纸面留出宽边；标题置顶，按阶段将标签绑定到具体圆盘。",
+          "en": "Use one large set of concentric color fields as the focal point and leave broad paper margins. Put the title above and tie each label to a specific stage disk."
+        },
+        "check": {
+          "zh": "第一眼可辨认整体圆形，阶段标签可独立定位。",
+          "en": "The circular view reads at first glance and stage labels remain identifiable."
+        }
+      },
+      {
+        "id": "R02-01",
+        "module": "02",
+        "binding": "core",
+        "priority": "must",
+        "evidence": {
+          "kind": "visible_observation",
+          "source": "../参考图.jpg",
+          "location": "黑内芯、钴蓝和明黄环、红边",
+          "note": "由单件馆藏参考图提取，已在本档案两种主题图中应用。"
+        },
+        "instruction": {
+          "zh": "由内向外使用炭黑、钴蓝、金黄和深红。背景用暖灰纸色，数值文字用深色墨。",
+          "en": "From center outward use charcoal, cobalt, yellow gold and deep red. Use warm gray paper and dark ink for values."
+        },
+        "check": {
+          "zh": "检查由内到外的色序，以及文字在纸底上的对比。",
+          "en": "Check the inside-to-outside color order and value-label contrast on paper."
+        }
+      },
+      {
+        "id": "R15-01",
+        "module": "15",
+        "binding": "core",
+        "priority": "must",
+        "evidence": {
+          "kind": "design_choice",
+          "source": "../参考图.jpg",
+          "location": "嵌套圆形与图内阶段标注",
+          "note": "圆盘面积与数值的关系是本次制图约束。"
+        },
+        "instruction": {
+          "zh": "对递增累计值使用由同一中心起算的圆盘面积，半径为数值平方根的倍数。图外列出准确数值，并把面积含义写进图注。",
+          "en": "For increasing cumulative values use whole disk area from a common center with radius proportional to the square root of the value. Supply exact labels and define area in the caption."
+        },
+        "check": {
+          "zh": "按全部圆盘而非露出的环带核对面积和数值。",
+          "en": "Verify each whole disk rather than its visible ring against the data."
+        }
+      }
+    ]
+  },
+  "task": {
+    "id": "SC-0004-TPL",
+    "mode": "extract",
+    "preset": "transfer",
+    "active_rule_ids": [
+      "R04-01",
+      "R02-01",
+      "R15-01"
+    ],
+    "slots": {
+      "SUBJECT": {
+        "zh": "{{SUBJECT}}",
+        "en": "{{SUBJECT}}"
+      },
+      "FOCUS": {
+        "zh": "{{FOCUS}}",
+        "en": "{{FOCUS}}"
+      },
+      "FORMAT": {
+        "zh": "{{FORMAT}}",
+        "en": "{{FORMAT}}"
+      },
+      "DATA": {
+        "zh": "{{DATA}}",
+        "en": "{{DATA}}"
+      }
+    },
+    "adaptations": {},
+    "limits": [
+      {
+        "zh": "使用给定数据，逐项核对单位、数据标签、数量和比例。使用当前主题的标题和图例。",
+        "en": "Use the supplied data. Verify units, labels, counts and scales. Supply a title and legend for the current subject."
+      },
+      {
+        "zh": "包含中文必要文字，图面只保留阅读需要的标签。",
+        "en": "Use the required Chinese copy and retain only the labels needed to read the chart."
+      }
+    ]
+  },
+  "review": {
+    "image_state": "not_generated",
+    "engine": null,
+    "external_model": null
+  }
+}

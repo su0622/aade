@@ -1,0 +1,125 @@
+{
+  "system_version": "2.0.0",
+  "style": {
+    "id": "SC-0001",
+    "version": "1.0.0",
+    "status": "candidate_programmatic_examples",
+    "name": {
+      "zh": "双向等大图符",
+      "en": "Bilateral unit pictograms"
+    },
+    "reference": {
+      "relative_path": "../../../../03-ISOTYPE信息图/GW-056-世界汽车保有量/案例图.jpg",
+      "source_url": "https://www.digital.wienbibliothek.at/wbrobv/content/titleinfo/2295773",
+      "publication_year": 1930,
+      "credit": "维也纳市立图书馆，Public Domain Mark 1.0"
+    },
+    "rules": [
+      {
+        "id": "R04-01",
+        "module": "04",
+        "binding": "core",
+        "priority": "must",
+        "evidence": {
+          "kind": "visible_observation",
+          "source": "../../../../03-ISOTYPE信息图/GW-056-世界汽车保有量/案例图.jpg",
+          "location": "中轴及三个年份图符带",
+          "note": "由单件馆藏参考图提取，已在本档案两种主题图中应用。"
+        },
+        "instruction": {
+          "zh": "沿固定竖基线分别向左右两侧安排每组图符，左边排从中轴向外，右边从中轴向外。每期一行，行标题放同一列。",
+          "en": "Use one fixed vertical divider. Build left and right groups from the divider outward. Give each period one row and align its label in a single column."
+        },
+        "check": {
+          "zh": "检查各期图符是否围绕同一分界组织。",
+          "en": "Check that every row is organized around the same divider."
+        }
+      },
+      {
+        "id": "R15-01",
+        "module": "15",
+        "binding": "core",
+        "priority": "must",
+        "evidence": {
+          "kind": "visible_observation",
+          "source": "../../../../03-ISOTYPE信息图/GW-056-世界汽车保有量/案例图.jpg",
+          "location": "1928 年汽车轮廓",
+          "note": "由单件馆藏参考图提取，已在本档案两种主题图中应用。"
+        },
+        "instruction": {
+          "zh": "同一指标保持同一尺寸与间距，以图符数表示量；主题变化时替换图符轮廓，并为每枚图符标固定单位。",
+          "en": "Keep symbol size and spacing constant for a measure. Encode amount by count. Substitute the silhouette for a new subject and state a fixed amount per symbol."
+        },
+        "check": {
+          "zh": "逐行按图例回算两侧数值。",
+          "en": "Recalculate both sides of each row from the legend."
+        }
+      },
+      {
+        "id": "R02-01",
+        "module": "02",
+        "binding": "core",
+        "priority": "must",
+        "evidence": {
+          "kind": "visible_observation",
+          "source": "../../../../03-ISOTYPE信息图/GW-056-世界汽车保有量/案例图.jpg",
+          "location": "纸面背景、黑色汽车与浅灰分界",
+          "note": "由单件馆藏参考图提取，已在本档案两种主题图中应用。"
+        },
+        "instruction": {
+          "zh": "暖白底，深炭灰承担数据信息，浅棕灰仅作分界与行辅助线。",
+          "en": "Use warm off-white paper, dark charcoal for the data and light brown-gray for the divider and row guides."
+        },
+        "check": {
+          "zh": "核对两组的量是否由位置和计数表示。",
+          "en": "Check that position and count identify the two groups and their amounts."
+        }
+      }
+    ]
+  },
+  "task": {
+    "id": "SC-0001-A",
+    "mode": "apply",
+    "preset": "transfer",
+    "active_rule_ids": [
+      "R04-01",
+      "R15-01",
+      "R02-01"
+    ],
+    "slots": {
+      "SUBJECT": {
+        "zh": "公共自行车车队",
+        "en": "Public bicycle fleets"
+      },
+      "FOCUS": {
+        "zh": "三个时点的区域车队规模",
+        "en": "Public bicycle fleets quantitative comparison"
+      },
+      "FORMAT": {
+        "zh": "1080 × 720 像素的中文横向信息图，PNG",
+        "en": "1080 × 720 px landscape infographic with Chinese labels, PNG"
+      }
+    },
+    "adaptations": {},
+    "limits": [
+      {
+        "zh": "顺序为 ['中心城区', '外围片区']，单位 辆。2022 [75, 50]，2023 [125, 75]，2024 [200, 125]。每枚图符为 25 辆。",
+        "en": "Series order ['中心城区', '外围片区'], unit 辆. 2022 [75, 50]，2023 [125, 75]，2024 [200, 125]. Each pictogram represents 25 辆."
+      },
+      {
+        "zh": "使用给定数据，逐项核对单位、数据标签、数量和比例。使用当前主题的标题和图例。",
+        "en": "Use the supplied data. Verify units, labels, counts and scales. Supply a title and legend for the current subject."
+      },
+      {
+        "zh": "包含中文必要文字，图面只保留阅读需要的标签。",
+        "en": "Use the required Chinese copy and retain only the labels needed to read the chart."
+      }
+    ],
+    "data_file": "基础数据集.csv"
+  },
+  "review": {
+    "image_state": "programmatically_rendered",
+    "engine": "Pillow 13.0.0",
+    "external_model": null
+  }
+}

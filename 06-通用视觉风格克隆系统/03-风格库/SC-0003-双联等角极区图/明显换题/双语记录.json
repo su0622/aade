@@ -1,0 +1,125 @@
+{
+  "system_version": "2.0.0",
+  "style": {
+    "id": "SC-0003",
+    "version": "1.0.0",
+    "status": "candidate_programmatic_examples",
+    "name": {
+      "zh": "双联等角极区图",
+      "en": "Paired equal-angle polar-area chart"
+    },
+    "reference": {
+      "relative_path": "../参考图.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Nightingale-mortality.jpg",
+      "publication_year": 1858,
+      "credit": "Wikimedia Commons 标为公有领域"
+    },
+    "rules": [
+      {
+        "id": "R04-01",
+        "module": "04",
+        "binding": "core",
+        "priority": "must",
+        "evidence": {
+          "kind": "visible_observation",
+          "source": "../参考图.jpg",
+          "location": "双极区面板与沿周边分布的月份",
+          "note": "由单件馆藏参考图提取，已在本档案两种主题图中应用。"
+        },
+        "instruction": {
+          "zh": "把两个时期并排成两幅极区面板。每幅从上方开始按顺时针排列十二个月，并共用标尺。",
+          "en": "Place two periods side by side as polar panels. Start at the top, run clockwise through twelve months and share a scale."
+        },
+        "check": {
+          "zh": "核对两面板的月序起点和半径尺度一致。",
+          "en": "Verify the same month order, start angle and radial scale in both panels."
+        }
+      },
+      {
+        "id": "R15-01",
+        "module": "15",
+        "binding": "core",
+        "priority": "must",
+        "evidence": {
+          "kind": "visible_observation",
+          "source": "../参考图.jpg",
+          "location": "各类从同一中心展开的等角扇区",
+          "note": "由单件馆藏参考图提取，已在本档案两种主题图中应用。"
+        },
+        "instruction": {
+          "zh": "每月使用等角扇区，各类别的面积由同一中心独立起算，半径随量值平方根变化。每月从较大扇区绘到较小扇区，以显露边界。",
+          "en": "Use equal-angle monthly wedges. Encode each category with independent area from the same center, setting radius proportional to the square root of the value. Draw larger wedges first within a month."
+        },
+        "check": {
+          "zh": "复核面积比例，禁止把半径直接按量值放大。",
+          "en": "Verify the area ratio and use square-root rather than linear radius scaling."
+        }
+      },
+      {
+        "id": "R02-01",
+        "module": "02",
+        "binding": "core",
+        "priority": "must",
+        "evidence": {
+          "kind": "visible_observation",
+          "source": "../参考图.jpg",
+          "location": "蓝、粉、深灰扇区",
+          "note": "由单件馆藏参考图提取，已在本档案两种主题图中应用。"
+        },
+        "instruction": {
+          "zh": "用灰青、柔粉和煤灰固定标记三类别，扇区边界用浅纸色辅助分隔。用新标题和图例描述本次类别。",
+          "en": "Use muted teal, soft pink and coal gray for three categories. Use pale paper-colored borders to separate wedges and supply a fresh title and legend."
+        },
+        "check": {
+          "zh": "两幅图的类别颜色一一对应。",
+          "en": "Check that category colors correspond across panels."
+        }
+      }
+    ]
+  },
+  "task": {
+    "id": "SC-0003-B",
+    "mode": "apply",
+    "preset": "transfer",
+    "active_rule_ids": [
+      "R04-01",
+      "R15-01",
+      "R02-01"
+    ],
+    "slots": {
+      "SUBJECT": {
+        "zh": "公共花园月度用水",
+        "en": "Public garden water use by month"
+      },
+      "FOCUS": {
+        "zh": "两年各用途的模拟用水",
+        "en": "Public garden water use by month quantitative comparison"
+      },
+      "FORMAT": {
+        "zh": "1080 × 720 像素的中文横向信息图，PNG",
+        "en": "1080 × 720 px landscape infographic with Chinese labels, PNG"
+      }
+    },
+    "adaptations": {},
+    "limits": [
+      {
+        "zh": "按顺时针从1月到12月，每月依次为 ['灌溉', '喷泉', '清洗']，单位 立方米。第一年 [[19,11,5],[20,9,5],[28,12,6],[43,17,6],[64,21,8],[77,25,9],[87,30,12],[90,31,10],[70,26,8],[52,19,8],[32,14,6],[21,11,5]]，第二年 [[18,10,5],[21,9,6],[26,12,6],[37,16,7],[50,20,9],[63,22,9],[69,26,11],[74,27,11],[54,24,8],[43,17,7],[30,12,6],[20,10,6]]",
+        "en": "Chronological January to December arrays. Values within each month follow ['灌溉', '喷泉', '清洗'], unit 立方米. 第一年 [[19,11,5],[20,9,5],[28,12,6],[43,17,6],[64,21,8],[77,25,9],[87,30,12],[90,31,10],[70,26,8],[52,19,8],[32,14,6],[21,11,5]]，第二年 [[18,10,5],[21,9,6],[26,12,6],[37,16,7],[50,20,9],[63,22,9],[69,26,11],[74,27,11],[54,24,8],[43,17,7],[30,12,6],[20,10,6]]"
+      },
+      {
+        "zh": "使用给定数据，逐项核对单位、数据标签、数量和比例。使用当前主题的标题和图例。",
+        "en": "Use the supplied data. Verify units, labels, counts and scales. Supply a title and legend for the current subject."
+      },
+      {
+        "zh": "包含中文必要文字，图面只保留阅读需要的标签。",
+        "en": "Use the required Chinese copy and retain only the labels needed to read the chart."
+      }
+    ],
+    "data_file": "基础数据集.csv"
+  },
+  "review": {
+    "image_state": "programmatically_rendered",
+    "engine": "Pillow 13.0.0",
+    "external_model": null
+  }
+}
