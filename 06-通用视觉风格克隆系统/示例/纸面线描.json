@@ -1,0 +1,60 @@
+{
+  "system_version": "2.0.0",
+  "style": {
+    "id": "DEMO-0001",
+    "version": "1.0.0",
+    "name": {"zh": "暖灰纸面线描", "en": "Warm-gray paper linework"},
+    "status": "synthetic_not_visually_verified",
+    "rules": [
+      {
+        "id": "R02-01", "module": "02", "binding": "core", "priority": "must",
+        "evidence": {"kind": "design_choice", "source": "synthetic_demo"},
+        "instruction": {
+          "zh": "暖灰纸色占主导，炭灰承担结构，砖红仅作局部强调。",
+          "en": "Use warm gray paper as the dominant color and charcoal gray for structure. Reserve brick red for a local accent."
+        },
+        "check": {"zh": "检查砖红是否局限于焦点区域。", "en": "Check that brick red is confined to the focal region."}
+      },
+      {
+        "id": "R06-01", "module": "06", "binding": "core", "priority": "must",
+        "evidence": {"kind": "design_choice", "source": "synthetic_demo"},
+        "instruction": {
+          "zh": "用炭灰细线概括外轮廓，内部结构线更细。主轮廓的辨识度优先。",
+          "en": "Summarize the outer contour with fine charcoal-gray lines. Make internal structural lines thinner so the outer contour remains legible."
+        },
+        "check": {"zh": "对照外轮廓与内部线的粗细。", "en": "Compare the weights of outer contours and internal lines."}
+      },
+      {
+        "id": "R09-01", "module": "09", "binding": "conditional", "priority": "should",
+        "evidence": {"kind": "design_choice", "source": "synthetic_demo"},
+        "instruction": {
+          "zh": "在没有小字或数据标记的纸面空白处，可保留轻微颗粒。",
+          "en": "Allow subtle paper grain in blank areas without small text or data marks."
+        }
+      }
+    ]
+  },
+  "task": {
+    "id": "DEMO-T01",
+    "mode": "apply",
+    "preset": "balanced",
+    "active_rule_ids": ["R02-01", "R06-01", "R09-01"],
+    "slots": {
+      "SUBJECT": {"zh": "雨后街角花店", "en": "A corner flower shop after rain"},
+      "SETTING": {"zh": "有浅水倒影的街角", "en": "A street corner with reflections in shallow puddles"},
+      "FOCUS": {"zh": "门前花桶", "en": "The flower bucket by the door"},
+      "FORMAT": {"zh": "4:3 横幅插图", "en": "4:3 landscape illustration"}
+    },
+    "adaptations": {
+      "R02-01": {
+        "zh": "由{{FOCUS}}承担砖红强调，其余主体由炭灰线刻画。",
+        "en": "Place the brick-red accent on {{FOCUS}} and use charcoal lines for the remaining forms."
+      }
+    },
+    "limits": [
+      {"zh": "交付一张插图。", "en": "Deliver one illustration."},
+      {"zh": "画面不添加店名、品牌或额外文字。", "en": "Keep the image free of shop names, brands, or added text."}
+    ]
+  },
+  "review": {"image_state": "not_generated"}
+}
